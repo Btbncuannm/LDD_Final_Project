@@ -1,0 +1,332 @@
+[   39.177969] SBTEST-115-B01
+[   40.234157] SBTEST-115-M01
+[   40.995478] sbpipe: loading out-of-tree module taints kernel.
+[   41.131964] sbpipe: init started
+[   41.172201] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   43.221713] sbpipe: unloaded
+[   45.469563] SBTEST-115-M02
+[   46.096927] sbpipe: init started
+[   46.097800] sbpipe: capacity must be at least 64
+[   46.812329] sbpipe: init started
+[   46.847863] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[   47.466696] sbpipe: unloaded
+[   49.426526] SBTEST-115-M03
+[   49.956529] sbpipe: init started
+[   49.994177] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   52.491627] sbpipe: unloaded
+[   54.800536] SBTEST-115-M04
+[   55.310895] sbpipe: init started
+[   55.355471] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   55.981535] sbpipe: unloaded
+[   56.954976] sbpipe: init started
+[   56.981209] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   57.604645] sbpipe: unloaded
+[   58.581189] sbpipe: init started
+[   58.612707] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   59.179869] sbpipe: unloaded
+[   60.130528] sbpipe: init started
+[   60.170948] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   60.796165] sbpipe: unloaded
+[   61.876947] sbpipe: init started
+[   61.928928] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   62.569326] sbpipe: unloaded
+[   63.782299] sbpipe: init started
+[   63.835153] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   64.438397] sbpipe: unloaded
+[   65.085095] sbpipe: init started
+[   65.118478] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   65.443956] sbpipe: unloaded
+[   65.969293] sbpipe: init started
+[   66.003204] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   66.330603] sbpipe: unloaded
+[   67.174150] sbpipe: init started
+[   67.254893] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   67.871596] sbpipe: unloaded
+[   68.927087] sbpipe: init started
+[   68.964487] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   69.675463] sbpipe: unloaded
+[   70.635604] sbpipe: init started
+[   70.668998] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   71.317756] sbpipe: unloaded
+[   72.367735] sbpipe: init started
+[   72.420960] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   73.040492] sbpipe: unloaded
+[   74.257607] sbpipe: init started
+[   74.296370] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   74.937801] sbpipe: unloaded
+[   75.936586] sbpipe: init started
+[   75.985250] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   76.652157] sbpipe: unloaded
+[   77.655806] sbpipe: init started
+[   77.712389] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   78.342354] sbpipe: unloaded
+[   79.428522] sbpipe: init started
+[   79.468047] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   80.048849] sbpipe: unloaded
+[   80.968591] sbpipe: init started
+[   81.012020] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   81.595853] sbpipe: unloaded
+[   82.523749] sbpipe: init started
+[   82.559625] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   83.162116] sbpipe: unloaded
+[   84.341813] sbpipe: init started
+[   84.401330] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   85.080612] sbpipe: unloaded
+[   86.068793] sbpipe: init started
+[   86.113341] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   86.736326] sbpipe: unloaded
+[   87.762635] sbpipe: init started
+[   87.791673] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   88.403265] sbpipe: unloaded
+[   89.477229] sbpipe: init started
+[   89.517118] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   89.951965] sbpipe: unloaded
+[   90.485088] sbpipe: init started
+[   90.506748] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   90.851825] sbpipe: unloaded
+[   91.374988] sbpipe: init started
+[   91.390241] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   91.707303] sbpipe: unloaded
+[   92.252166] sbpipe: init started
+[   92.279266] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   92.599402] sbpipe: unloaded
+[   93.720954] sbpipe: init started
+[   93.763239] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   94.516141] sbpipe: unloaded
+[   95.560467] sbpipe: init started
+[   95.613475] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   96.204340] sbpipe: unloaded
+[   97.226086] sbpipe: init started
+[   97.276953] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   97.847104] sbpipe: unloaded
+[   98.773476] sbpipe: init started
+[   98.809278] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   99.435939] sbpipe: unloaded
+[  100.452341] sbpipe: init started
+[  100.505591] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  101.100070] sbpipe: unloaded
+[  102.156742] sbpipe: init started
+[  102.181481] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  102.848170] sbpipe: unloaded
+[  103.842347] sbpipe: init started
+[  103.923727] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  104.588484] sbpipe: unloaded
+[  105.656190] sbpipe: init started
+[  105.691221] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  106.264667] sbpipe: unloaded
+[  107.404892] sbpipe: init started
+[  107.447348] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  108.087639] sbpipe: unloaded
+[  109.103727] sbpipe: init started
+[  109.152915] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  109.821310] sbpipe: unloaded
+[  111.112209] sbpipe: init started
+[  111.164789] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  111.828068] sbpipe: unloaded
+[  112.860951] sbpipe: init started
+[  112.897323] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  113.465833] sbpipe: unloaded
+[  114.532525] sbpipe: init started
+[  114.570114] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  115.605583] sbpipe: unloaded
+[  116.717672] sbpipe: init started
+[  116.798738] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  117.143365] sbpipe: unloaded
+[  117.706883] sbpipe: init started
+[  117.723044] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  118.061087] sbpipe: unloaded
+[  118.609041] sbpipe: init started
+[  118.632846] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  119.256166] sbpipe: unloaded
+[  120.312566] sbpipe: init started
+[  120.375977] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  120.992816] sbpipe: unloaded
+[  122.075634] sbpipe: init started
+[  122.133487] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  122.763327] sbpipe: unloaded
+[  123.850707] sbpipe: init started
+[  123.887790] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  124.527800] sbpipe: unloaded
+[  125.583506] sbpipe: init started
+[  125.666184] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  126.301379] sbpipe: unloaded
+[  127.364537] sbpipe: init started
+[  127.432849] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  128.001023] sbpipe: unloaded
+[  129.057917] sbpipe: init started
+[  129.104153] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  129.780608] sbpipe: unloaded
+[  130.831670] sbpipe: init started
+[  130.895246] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  131.523666] sbpipe: unloaded
+[  132.622658] sbpipe: init started
+[  132.696871] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  133.296227] sbpipe: unloaded
+[  134.374726] sbpipe: init started
+[  134.441147] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  135.029175] sbpipe: unloaded
+[  140.653407] SBTEST-115-F01-4096
+[  141.767137] sbpipe: init started
+[  141.835366] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  144.524019] sbpipe: unloaded
+[  146.328686] SBTEST-115-F02-4096
+[  146.901139] sbpipe: init started
+[  146.979905] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  148.957399] sbpipe: unloaded
+[  150.079202] SBTEST-115-F03-4096
+[  150.385224] sbpipe: init started
+[  150.436782] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  152.084063] sbpipe: unloaded
+[  153.653110] SBTEST-115-F04-4096
+[  154.163023] sbpipe: init started
+[  154.199443] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  158.579870] sbpipe: unloaded
+[  160.159462] SBTEST-115-R02-4096
+[  160.686390] sbpipe: init started
+[  160.731745] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  164.189887] sbpipe: unloaded
+[  165.907955] SBTEST-115-R03-4096
+[  166.739150] sbpipe: init started
+[  166.788376] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  170.385151] sbpipe: unloaded
+[  173.381229] SBTEST-115-W01-4096
+[  173.910206] sbpipe: init started
+[  173.962330] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  176.112129] sbpipe: unloaded
+[  177.884805] SBTEST-115-W02-4096
+[  178.573133] sbpipe: init started
+[  178.632684] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  180.816626] sbpipe: unloaded
+[  181.731553] SBTEST-115-W03-4096
+[  182.025923] sbpipe: init started
+[  182.053071] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  184.485582] sbpipe: unloaded
+[  186.103918] SBTEST-115-W04-4096
+[  186.660132] sbpipe: init started
+[  186.707918] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  188.813560] sbpipe: unloaded
+[  190.510959] SBTEST-115-A01-4096
+[  191.093600] sbpipe: init started
+[  191.156974] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  193.172677] sbpipe: unloaded
+[  194.838274] SBTEST-115-A02-4096
+[  195.367609] sbpipe: init started
+[  195.419999] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  198.434767] sbpipe: unloaded
+[  200.249163] SBTEST-115-N01-4096
+[  200.803802] sbpipe: init started
+[  200.861526] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  202.972043] sbpipe: unloaded
+[  204.672415] SBTEST-115-G01-4096
+[  205.229463] sbpipe: init started
+[  205.268042] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  208.981861] sbpipe: unloaded
+[  210.825035] SBTEST-115-G02-4096
+[  211.428773] sbpipe: init started
+[  211.480212] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  215.878122] sbpipe: unloaded
+[  216.769909] SBTEST-115-E01-4096
+[  217.062825] sbpipe: init started
+[  217.080501] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  218.099434] sbpipe: unloaded
+[  219.678640] SBTEST-115-P01-4096
+[  220.220443] sbpipe: init started
+[  220.295758] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  222.375208] sbpipe: unloaded
+[  224.024438] SBTEST-115-P02-4096
+[  224.571623] sbpipe: init started
+[  224.609906] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  227.556709] sbpipe: unloaded
+[  229.237643] SBTEST-115-F01-64
+[  229.867885] sbpipe: init started
+[  229.916062] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  231.899372] sbpipe: unloaded
+[  233.530152] SBTEST-115-F02-64
+[  234.066851] sbpipe: init started
+[  234.101274] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  236.143104] sbpipe: unloaded
+[  237.905246] SBTEST-115-F03-64
+[  238.469628] sbpipe: init started
+[  238.528663] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  240.627150] sbpipe: unloaded
+[  242.497038] SBTEST-115-F04-64
+[  243.013645] sbpipe: init started
+[  243.051884] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  248.892699] sbpipe: unloaded
+[  250.801736] SBTEST-115-R02-64
+[  251.333266] sbpipe: init started
+[  251.380641] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  255.213180] sbpipe: unloaded
+[  257.048946] SBTEST-115-R03-64
+[  257.693095] sbpipe: init started
+[  257.724694] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  260.675003] sbpipe: unloaded
+[  262.168686] SBTEST-115-W01-64
+[  262.443700] sbpipe: init started
+[  262.463794] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  263.628018] sbpipe: unloaded
+[  264.505133] SBTEST-115-W02-64
+[  264.782695] sbpipe: init started
+[  264.800512] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  266.308904] sbpipe: unloaded
+[  267.780771] SBTEST-115-W03-64
+[  268.367004] sbpipe: init started
+[  268.418358] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  271.412062] sbpipe: unloaded
+[  272.964310] SBTEST-115-W04-64
+[  273.523566] sbpipe: init started
+[  273.556645] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  275.894837] sbpipe: unloaded
+[  278.036622] SBTEST-115-A01-64
+[  278.583880] sbpipe: init started
+[  278.620138] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  280.808386] sbpipe: unloaded
+[  282.575591] SBTEST-115-A02-64
+[  283.130677] sbpipe: init started
+[  283.188093] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  287.580907] sbpipe: unloaded
+[  290.084013] SBTEST-115-N01-64
+[  290.749376] sbpipe: init started
+[  290.844463] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  293.543579] sbpipe: unloaded
+[  295.384597] SBTEST-115-G01-64
+[  296.235154] sbpipe: init started
+[  296.276823] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  302.755317] sbpipe: unloaded
+[  304.140690] SBTEST-115-G02-64
+[  304.934981] sbpipe: init started
+[  305.000026] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  309.867613] sbpipe: unloaded
+[  311.997043] SBTEST-115-E01-64
+[  312.843538] sbpipe: init started
+[  312.920470] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  315.993718] sbpipe: unloaded
+[  318.674416] SBTEST-115-P01-64
+[  319.900169] sbpipe: init started
+[  320.029080] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  323.207697] sbpipe: unloaded
+[  325.227261] SBTEST-115-P02-64
+[  325.948865] sbpipe: init started
+[  326.047704] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  326.286557] random: crng init done
+[  328.547230] sbpipe: unloaded
+[  329.600274] SBTEST-115-A03-128
+[  330.022800] sbpipe: init started
+[  330.047427] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=128
+[  342.401350] sbpipe: unloaded
+[  345.116438] SBTEST-115-C01-1000
+[  345.853313] sbpipe: init started
+[  345.887429] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=1000
+[  409.753738] sbpipe: unloaded
+[  412.070297] SBTEST-115-C02-1000
+[  412.412305] sbpipe: init started
+[  412.472560] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=1000
+[  425.830383] sbpipe: unloaded
+[  426.792001] SBTEST-115-C03-512
+[  427.077820] sbpipe: init started
+[  427.103065] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=512
+[  450.448215] sbpipe: unloaded
+[  452.328934] SBTEST-115-MUT
+[  453.072475] sbpipe: init started
+[  453.131624] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=1000
+[  455.776129] sbpipe: unloaded

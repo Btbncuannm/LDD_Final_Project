@@ -1,0 +1,69 @@
+Kernel: 5.15.163-dirty aarch64, CPU: 2
+PASS  B01  bien dich khong canh bao
+PASS  M01  tao sbpipe0/1, major dong, class, capacity mac dinh
+insmod: ERROR: could not insert module ./sbpipe.ko: Invalid parameters
+PASS  M02  tham so capacity: 63 bi tu choi, 64 duoc nhan
+rmmod: ERROR: Module sbpipe is in use
+rmmod: ERROR: Module sbpipe is in use
+rmmod: ERROR: Module sbpipe is in use
+rmmod: ERROR: Module sbpipe is in use
+PASS  M03  rmmod khi con file mo bi tu choi; dong het thi go sach
+PASS  M04  nap/go 50 lan
+PASS  F01@4096  stream: lseek/pread/pwrite = ESPIPE
+PASS  F02@4096  hai thiet bi doc lap
+PASS  F03@4096  read FIFO, toi da so byte yeu cau
+PASS  F04@4096  ring buffer quay vong
+PASS  R02@4096  read ngu khi rong va con writer
+PASS  R03@4096  EOF khi khong con writer
+PASS  W01@4096  write mot phan khi gan day
+PASS  W02@4096  write rat lon van luu phan vua cho
+PASS  W03@4096  write ngu khi day
+PASS  W04@4096  write blocking lon hon capacity
+PASS  A01@4096  atomic <=64, nonblock
+PASS  A02@4096  atomic <=64, blocking
+PASS  N01@4096  O_NONBLOCK = EAGAIN
+PASS  G01@4096  signal: EINTR, buffer khong doi
+PASS  G02@4096  signal + SA_RESTART: ERESTARTSYS
+PASS  E01@4096  con tro loi = EFAULT, buffer khong doi
+PASS  P01@4096  poll theo trang thai
+PASS  P02@4096  poll duoc danh thuc
+PASS  F01@64  stream: lseek/pread/pwrite = ESPIPE
+PASS  F02@64  hai thiet bi doc lap
+PASS  F03@64  read FIFO, toi da so byte yeu cau
+PASS  F04@64  ring buffer quay vong
+PASS  R02@64  read ngu khi rong va con writer
+PASS  R03@64  EOF khi khong con writer
+PASS  W01@64  write mot phan khi gan day
+PASS  W02@64  write rat lon van luu phan vua cho
+PASS  W03@64  write ngu khi day
+PASS  W04@64  write blocking lon hon capacity
+PASS  A01@64  atomic <=64, nonblock
+PASS  A02@64  atomic <=64, blocking
+PASS  N01@64  O_NONBLOCK = EAGAIN
+PASS  G01@64  signal: EINTR, buffer khong doi
+PASS  G02@64  signal + SA_RESTART: ERESTARTSYS
+PASS  E01@64  con tro loi = EFAULT, buffer khong doi
+PASS  P01@64  poll theo trang thai
+PASS  P02@64  poll duoc danh thuc
+PASS  A03@128  atomic nhieu writer, record 4..64 + writer khoi lon
+    dev0 writer0: gui 14979, nhan 14979 record
+    dev0 writer1: gui 15217, nhan 15217 record
+    dev0 writer2: gui 14469, nhan 14469 record
+    dev0 writer3: gui 15405, nhan 15405 record
+PASS  C01@1000  stress 4 writer / 4 reader, 60 s
+    dev0 writer0: gui 1565, nhan 1565 record
+    dev0 writer1: gui 1446, nhan 1446 record
+    dev0 writer2: gui 1340, nhan 1340 record
+    dev0 writer3: gui 1729, nhan 1729 record
+    dev1 writer0: gui 1262, nhan 1262 record
+    dev1 writer1: gui 1599, nhan 1599 record
+    dev1 writer2: gui 1585, nhan 1585 record
+    dev1 writer3: gui 1589, nhan 1589 record
+PASS  C02@1000  stress dong thoi 2 thiet bi
+PASS  C03@512  bao toan byte voi write lon
+    FAIL sbtest.c:683: (!(old & bit))     FAIL sbtest.c:683: (!(old & bit)) doc 2 lan: writer 0 seq 17    FAIL sbtest.c:683: (!(old & bit)) doc 2 lan: writer 2 seq 1doc 2 lan: writer 0 seq 7 [errno=0 Success]
+ [errno=0 Success]
+ [errno=0 Success]
+PASS  MUT01  C01 phai FAIL tren driver bo lock (FAIL o tren la mong doi)
+PASS  DMESG  toan bo dmesg trong lan chay
+Tong: 47 PASS, 0 FAIL

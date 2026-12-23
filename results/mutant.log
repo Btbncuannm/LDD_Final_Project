@@ -1,0 +1,3 @@
+    FAIL sbtest.c:683: (!(old & bit))     FAIL sbtest.c:683: (!(old & bit)) doc 2 lan: writer 0 seq 17    FAIL sbtest.c:683: (!(old & bit)) doc 2 lan: writer 2 seq 1doc 2 lan: writer 0 seq 7 [errno=0 Success]
+ [errno=0 Success]
+ [errno=0 Success]

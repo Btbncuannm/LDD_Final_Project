@@ -1,0 +1,47 @@
+B01	PASS	bien dich khong canh bao
+M01	PASS	tao sbpipe0/1, major dong, class, capacity mac dinh
+M02	PASS	tham so capacity: 63 bi tu choi, 64 duoc nhan
+M03	PASS	rmmod khi con file mo bi tu choi; dong het thi go sach
+M04	PASS	nap/go 50 lan
+F01@4096	PASS	stream: lseek/pread/pwrite = ESPIPE
+F02@4096	PASS	hai thiet bi doc lap
+F03@4096	PASS	read FIFO, toi da so byte yeu cau
+F04@4096	PASS	ring buffer quay vong
+R02@4096	PASS	read ngu khi rong va con writer
+R03@4096	PASS	EOF khi khong con writer
+W01@4096	PASS	write mot phan khi gan day
+W02@4096	PASS	write rat lon van luu phan vua cho
+W03@4096	PASS	write ngu khi day
+W04@4096	PASS	write blocking lon hon capacity
+A01@4096	PASS	atomic <=64, nonblock
+A02@4096	PASS	atomic <=64, blocking
+N01@4096	PASS	O_NONBLOCK = EAGAIN
+G01@4096	PASS	signal: EINTR, buffer khong doi
+G02@4096	PASS	signal + SA_RESTART: ERESTARTSYS
+E01@4096	PASS	con tro loi = EFAULT, buffer khong doi
+P01@4096	PASS	poll theo trang thai
+P02@4096	PASS	poll duoc danh thuc
+F01@64	PASS	stream: lseek/pread/pwrite = ESPIPE
+F02@64	PASS	hai thiet bi doc lap
+F03@64	PASS	read FIFO, toi da so byte yeu cau
+F04@64	PASS	ring buffer quay vong
+R02@64	PASS	read ngu khi rong va con writer
+R03@64	PASS	EOF khi khong con writer
+W01@64	PASS	write mot phan khi gan day
+W02@64	PASS	write rat lon van luu phan vua cho
+W03@64	PASS	write ngu khi day
+W04@64	PASS	write blocking lon hon capacity
+A01@64	PASS	atomic <=64, nonblock
+A02@64	PASS	atomic <=64, blocking
+N01@64	PASS	O_NONBLOCK = EAGAIN
+G01@64	PASS	signal: EINTR, buffer khong doi
+G02@64	PASS	signal + SA_RESTART: ERESTARTSYS
+E01@64	PASS	con tro loi = EFAULT, buffer khong doi
+P01@64	PASS	poll theo trang thai
+P02@64	PASS	poll duoc danh thuc
+A03@128	PASS	atomic nhieu writer, record 4..64 + writer khoi lon
+C01@1000	PASS	stress 4 writer / 4 reader, 60 s
+C02@1000	PASS	stress dong thoi 2 thiet bi
+C03@512	PASS	bao toan byte voi write lon
+MUT01	PASS	C01 phai FAIL tren driver bo lock (FAIL o tren la mong doi)
+DMESG	PASS	toan bo dmesg trong lan chay

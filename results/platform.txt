@@ -1,0 +1,2 @@
+Linux (none) 5.15.163-dirty #2 SMP PREEMPT Wed Dec 23 04:43:37 EST 2026 aarch64 aarch64 aarch64 GNU/Linux
+CPU: 2

@@ -1,0 +1,605 @@
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+[    0.000000] Linux version 5.15.163-dirty (linuxmint@linuxmint203) (aarch64-linux-gnu-gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0, GNU ld (GNU Binutils for Ubuntu) 2.34) #2 SMP PREEMPT Wed Dec 23 04:43:37 EST 2026
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] efi: UEFI not found.
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0xbfbf9b00-0xbfbfbfff]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x00000000bfffffff]
+[    0.000000] cma: Reserved 32 MiB at 0x00000000bb800000
+[    0.000000] kasan: KernelAddressSanitizer initialized
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv0.2 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] percpu: Embedded 29 pages/cpu s81680 r8192 d28912 u118784
+[    0.000000] pcpu-alloc: s81680 r8192 d28912 u118784 alloc=29*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: Spectre-v2
+[    0.000000] CPU features: detected: Spectre-v3a
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: detected: ARM erratum 834220
+[    0.000000] CPU features: detected: ARM erratum 1742098
+[    0.000000] CPU features: detected: ARM erratum 832075
+[    0.000000] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 516096
+[    0.000000] Policy zone: DMA
+[    0.000000] Kernel command line: root=/dev/vda rw rootwait console=ttyAMA0 init=/bin/bash
+[    0.000000] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.000000] Memory: 1646216K/2097152K available (24896K kernel code, 17498K rwdata, 17288K rodata, 22848K init, 11560K bss, 418168K reserved, 32768K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] trace event string verifier disabled
+[    0.000000] Running RCU self tests
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU event tracing is enabled.
+[    0.000000] rcu: 	RCU lockdep checking is enabled.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=256 to nr_cpu_ids=2.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000087] sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.017781] Console: colour dummy device 80x25
+[    0.019343] Lock dependency validator: Copyright (c) 2006 Red Hat, Inc., Ingo Molnar
+[    0.019601] ... MAX_LOCKDEP_SUBCLASSES:  8
+[    0.019794] ... MAX_LOCK_DEPTH:          48
+[    0.019990] ... MAX_LOCKDEP_KEYS:        8192
+[    0.020156] ... CLASSHASH_SIZE:          4096
+[    0.020316] ... MAX_LOCKDEP_ENTRIES:     32768
+[    0.020478] ... MAX_LOCKDEP_CHAINS:      65536
+[    0.020641] ... CHAINHASH_SIZE:          32768
+[    0.020803]  memory used by lock dependency info: 6365 kB
+[    0.020970]  memory used for stack traces: 4224 kB
+[    0.021133]  per task-struct memory footprint: 1920 bytes
+[    0.024662] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.025091] pid_max: default: 32768 minimum: 301
+[    0.029590] LSM: Security Framework initializing
+[    0.036900] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.037203] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.189197] Running RCU-tasks wait API self tests
+[    0.221200] rcu: Hierarchical SRCU implementation.
+[    0.241978] EFI services will not be available.
+[    0.250764] smp: Bringing up secondary CPUs ...
+[    0.278932] Detected PIPT I-cache on CPU1
+[    0.280519] CPU1: Booted secondary processor 0x0000000001 [0x411fd070]
+[    0.297066] smp: Brought up 1 node, 2 CPUs
+[    0.297568] SMP: Total of 2 processors activated.
+[    0.297836] CPU features: detected: 32-bit EL0 Support
+[    0.298047] CPU features: detected: 32-bit EL1 Support
+[    0.298327] CPU features: detected: CRC32 instructions
+[    0.649915] CPU: All CPU(s) started at EL1
+[    0.651508] alternatives: patching kernel code
+[    0.711095] Callback from call_rcu_tasks() invoked.
+[    0.731342] devtmpfs: initialized
+[    0.956152] KASLR disabled due to lack of seed
+[    0.970125] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.970812] futex hash table entries: 512 (order: 4, 65536 bytes, linear)
+[    1.038926] pinctrl core: initialized pinctrl subsystem
+[    1.130056] DMI not present or invalid.
+[    1.162324] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    1.238871] DMA: preallocated 256 KiB GFP_KERNEL pool for atomic allocations
+[    1.244232] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    1.251138] DMA: preallocated 256 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    1.254380] audit: initializing netlink subsys (disabled)
+[    1.265313] audit: type=2000 audit(1.024:1): state=initialized audit_enabled=0 res=1
+[    1.339853] thermal_sys: Registered thermal governor 'step_wise'
+[    1.340132] thermal_sys: Registered thermal governor 'power_allocator'
+[    1.345441] cpuidle: using governor menu
+[    1.355657] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    1.359604] ASID allocator initialised with 65536 entries
+[    1.453147] Serial: AMBA PL011 UART driver
+[    2.145206] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 47, base_baud = 0) is a PL011 rev1
+[    2.186376] printk: console [ttyAMA0] enabled
+[    3.119953] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+[    3.122002] HugeTLB registered 32.0 MiB page size, pre-allocated 0 pages
+[    3.123222] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+[    3.124846] HugeTLB registered 64.0 KiB page size, pre-allocated 0 pages
+[    3.263832] cryptd: max_cpu_qlen set to 1000
+[    3.505826] ACPI: Interpreter disabled.
+[    3.629254] iommu: Default domain type: Translated 
+[    3.629815] iommu: DMA domain TLB invalidation policy: strict mode 
+[    3.649778] vgaarb: loaded
+[    3.713974] SCSI subsystem initialized
+[    3.722291] libata version 3.00 loaded.
+[    3.750598] usbcore: registered new interface driver usbfs
+[    3.754518] usbcore: registered new interface driver hub
+[    3.762447] usbcore: registered new device driver usb
+[    3.803795] pps_core: LinuxPPS API ver. 1 registered
+[    3.805083] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    3.809382] PTP clock support registered
+[    3.822116] EDAC MC: Ver: 3.0.0
+[    3.946123] FPGA manager framework
+[    3.954729] Advanced Linux Sound Architecture Driver Initialized.
+[    4.054353] clocksource: Switched to clocksource arch_sys_counter
+[    7.773079] VFS: Disk quotas dquot_6.6.0
+[    7.775722] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    7.792639] pnp: PnP ACPI: disabled
+[    8.213021] NET: Registered PF_INET protocol family
+[    8.218701] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    8.308039] tcp_listen_portaddr_hash hash table entries: 1024 (order: 4, 73728 bytes, linear)
+[    8.313007] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    8.314990] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    8.356738] TCP bind hash table entries: 16384 (order: 8, 1179648 bytes, linear)
+[    8.407705] TCP: Hash tables configured (established 16384 bind 16384)
+[    8.414714] UDP hash table entries: 1024 (order: 5, 163840 bytes, linear)
+[    8.419665] UDP-Lite hash table entries: 1024 (order: 5, 163840 bytes, linear)
+[    8.430983] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    8.507661] RPC: Registered named UNIX socket transport module.
+[    8.509195] RPC: Registered udp transport module.
+[    8.510154] RPC: Registered tcp transport module.
+[    8.517575] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    8.526838] PCI: CLS 0 bytes, default 64
+[    8.677591] hw perfevents: enabled with armv8_pmuv3 PMU driver, 5 counters available
+[    8.684551] kvm [1]: HYP mode not available
+[    8.983708] Initialise system trusted keyrings
+[    8.992902] workingset: timestamp_bits=42 max_order=19 bucket_order=0
+[    9.596882] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    9.696170] NFS: Registering the id_resolver key type
+[    9.698276] Key type id_resolver registered
+[    9.698999] Key type id_legacy registered
+[    9.704432] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[    9.705395] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[    9.722004] 9p: Installing v9fs 9p2000 file system support
+[    9.838724] Key type asymmetric registered
+[    9.839793] Asymmetric key parser 'x509' registered
+[    9.850708] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 245)
+[    9.853205] io scheduler mq-deadline registered
+[    9.885113] io scheduler kyber registered
+[   10.393546] pl061_gpio 9030000.pl061: PL061 GPIO chip registered
+[   10.544706] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[   10.548380] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[   10.551902] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[   10.554416] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[   10.580582] pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+[   11.124472] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[   11.156115] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[   11.177579] pci_bus 0000:00: root bus resource [bus 00-ff]
+[   11.179574] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[   11.180825] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[   11.184428] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[   11.195103] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000
+[   11.294585] pci 0000:00:01.0: [1af4:1000] type 00 class 0x020000
+[   11.305442] pci 0000:00:01.0: reg 0x10: [io  0x0000-0x001f]
+[   11.310684] pci 0000:00:01.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[   11.315030] pci 0000:00:01.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[   11.331345] pci 0000:00:01.0: reg 0x30: [mem 0x00000000-0x0007ffff pref]
+[   11.392802] pci 0000:00:02.0: [1af4:1009] type 00 class 0x000200
+[   11.403511] pci 0000:00:02.0: reg 0x10: [io  0x0000-0x001f]
+[   11.415707] pci 0000:00:02.0: reg 0x14: [mem 0x00000000-0x00000fff]
+[   11.418549] pci 0000:00:02.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit pref]
+[   11.488793] pci 0000:00:01.0: BAR 6: assigned [mem 0x10000000-0x1007ffff pref]
+[   11.503454] pci 0000:00:01.0: BAR 4: assigned [mem 0x8000000000-0x8000003fff 64bit pref]
+[   11.511206] pci 0000:00:02.0: BAR 4: assigned [mem 0x8000004000-0x8000007fff 64bit pref]
+[   11.514097] pci 0000:00:01.0: BAR 1: assigned [mem 0x10080000-0x10080fff]
+[   11.520547] pci 0000:00:02.0: BAR 1: assigned [mem 0x10081000-0x10081fff]
+[   11.526994] pci 0000:00:01.0: BAR 0: assigned [io  0x1000-0x101f]
+[   11.529279] pci 0000:00:02.0: BAR 0: assigned [io  0x1020-0x103f]
+[   11.816045] EINJ: ACPI disabled.
+[   13.103246] virtio-pci 0000:00:01.0: enabling device (0000 -> 0003)
+[   13.186986] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[   13.744239] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[   14.030484] SuperH (H)SCI(F) driver initialized
+[   14.100198] msm_serial: driver initialized
+[   14.264326] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[   14.941036] loop: module loaded
+[   14.975490] virtio_blk virtio0: [vda] 4194304 512-byte logical blocks (2.15 GB/2.00 GiB)
+[   15.375389] megasas: 07.717.02.00-rc1
+[   15.796410] physmap-flash 0.flash: physmap platform flash device: [mem 0x00000000-0x03ffffff]
+[   15.803100] 0.flash: Found 2 x16 devices at 0x0 in 32-bit bank. Manufacturer ID 0x000000 Chip ID 0x000000
+[   15.810502] Intel/Sharp Extended Query Table at 0x0031
+[   15.814181] Using buffer write method
+[   15.816183] erase region 0: offset=0x0,size=0x40000,blocks=256
+[   16.181331] physmap-flash 0.flash: physmap platform flash device: [mem 0x04000000-0x07ffffff]
+[   16.185059] 0.flash: Found 2 x16 devices at 0x0 in 32-bit bank. Manufacturer ID 0x000000 Chip ID 0x000000
+[   16.189079] Intel/Sharp Extended Query Table at 0x0031
+[   16.192241] Using buffer write method
+[   16.193247] erase region 0: offset=0x0,size=0x40000,blocks=256
+[   16.193753] Concatenating MTD devices:
+[   16.194575] (0): "0.flash"
+[   16.195125] (1): "0.flash"
+[   16.195640] into device "0.flash"
+[   16.918704] tun: Universal TUN/TAP device driver, 1.6
+[   17.195271] thunder_xcv, ver 1.0
+[   17.202778] thunder_bgx, ver 1.0
+[   17.217409] nicpf, ver 1.0
+[   17.365928] hns3: Hisilicon Ethernet Network Driver for Hip08 Family - version
+[   17.368980] hns3: Copyright (c) 2017 Huawei Corporation.
+[   17.387760] hclge is initializing
+[   17.398024] e1000: Intel(R) PRO/1000 Network Driver
+[   17.409331] e1000: Copyright (c) 1999-2006 Intel Corporation.
+[   17.437876] e1000e: Intel(R) PRO/1000 Network Driver
+[   17.442453] e1000e: Copyright(c) 1999 - 2015 Intel Corporation.
+[   17.462035] igb: Intel(R) Gigabit Ethernet Network Driver
+[   17.469403] igb: Copyright (c) 2007-2014 Intel Corporation.
+[   17.496716] igbvf: Intel(R) Gigabit Virtual Function Network Driver
+[   17.510412] igbvf: Copyright (c) 2009 - 2012 Intel Corporation.
+[   17.580903] sky2: driver version 1.30
+[   17.780763] VFIO - User Level meta-driver version: 0.3
+[   18.022082] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[   18.024734] ehci-pci: EHCI PCI platform driver
+[   18.045098] ehci-platform: EHCI generic platform driver
+[   18.063640] ehci-orion: EHCI orion driver
+[   18.075498] ehci-exynos: EHCI Exynos driver
+[   18.088701] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[   18.093239] ohci-pci: OHCI PCI platform driver
+[   18.108790] ohci-platform: OHCI generic platform driver
+[   18.123928] ohci-exynos: OHCI Exynos driver
+[   18.194519] hrtimer: interrupt took 19294528 ns
+[   18.205893] usbcore: registered new interface driver usb-storage
+[   18.581245] rtc-pl031 9010000.pl031: registered as rtc0
+[   18.585683] rtc-pl031 9010000.pl031: setting system clock to 2026-12-23T10:08:22 UTC (1798020502)
+[   18.633827] i2c_dev: i2c /dev entries driver
+[   19.212842] sdhci: Secure Digital Host Controller Interface driver
+[   19.215223] sdhci: Copyright(c) Pierre Ossman
+[   19.291783] Synopsys Designware Multimedia Card Interface Driver
+[   19.420063] sdhci-pltfm: SDHCI platform and OF driver helper
+[   19.637933] ledtrig-cpu: registered to indicate activity on CPUs
+[   19.850854] usbcore: registered new interface driver usbhid
+[   19.851517] usbhid: USB HID core driver
+[   20.388287] NET: Registered PF_PACKET protocol family
+[   20.408740] 9pnet: Installing 9P2000 support
+[   20.522047] Key type dns_resolver registered
+[   20.570415] Loading compiled-in X.509 certificates
+[   20.773036] input: gpio-keys as /devices/platform/gpio-keys/input/input0
+[   21.020763] clk: Disabling unused clocks
+[   21.024747] ALSA device list:
+[   21.027639]   No soundcards found.
+[   21.100405] uart-pl011 9000000.pl011: no DMA platform data
+[   21.561720] EXT4-fs (vda): mounted filesystem with ordered data mode. Opts: (null). Quota mode: none.
+[   21.569811] VFS: Mounted root (ext4 filesystem) on device 254:0.
+[   21.679788] devtmpfs: mounted
+[   22.200552] Freeing unused kernel memory: 22848K
+[   22.206289] Run /bin/bash as init process
+[   22.209023]   with arguments:
+[   22.209250]     /bin/bash
+[   22.209520]   with environment:
+[   22.209726]     HOME=/
+[   22.210574]     TERM=linux
+[   39.174955] SBTEST-115-RUN
+[   39.177969] SBTEST-115-B01
+[   40.234157] SBTEST-115-M01
+[   40.995478] sbpipe: loading out-of-tree module taints kernel.
+[   41.131964] sbpipe: init started
+[   41.172201] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   43.221713] sbpipe: unloaded
+[   45.469563] SBTEST-115-M02
+[   46.096927] sbpipe: init started
+[   46.097800] sbpipe: capacity must be at least 64
+[   46.812329] sbpipe: init started
+[   46.847863] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[   47.466696] sbpipe: unloaded
+[   49.426526] SBTEST-115-M03
+[   49.956529] sbpipe: init started
+[   49.994177] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   52.491627] sbpipe: unloaded
+[   54.800536] SBTEST-115-M04
+[   55.310895] sbpipe: init started
+[   55.355471] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   55.981535] sbpipe: unloaded
+[   56.954976] sbpipe: init started
+[   56.981209] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   57.604645] sbpipe: unloaded
+[   58.581189] sbpipe: init started
+[   58.612707] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   59.179869] sbpipe: unloaded
+[   60.130528] sbpipe: init started
+[   60.170948] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   60.796165] sbpipe: unloaded
+[   61.876947] sbpipe: init started
+[   61.928928] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   62.569326] sbpipe: unloaded
+[   63.782299] sbpipe: init started
+[   63.835153] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   64.438397] sbpipe: unloaded
+[   65.085095] sbpipe: init started
+[   65.118478] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   65.443956] sbpipe: unloaded
+[   65.969293] sbpipe: init started
+[   66.003204] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   66.330603] sbpipe: unloaded
+[   67.174150] sbpipe: init started
+[   67.254893] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   67.871596] sbpipe: unloaded
+[   68.927087] sbpipe: init started
+[   68.964487] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   69.675463] sbpipe: unloaded
+[   70.635604] sbpipe: init started
+[   70.668998] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   71.317756] sbpipe: unloaded
+[   72.367735] sbpipe: init started
+[   72.420960] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   73.040492] sbpipe: unloaded
+[   74.257607] sbpipe: init started
+[   74.296370] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   74.937801] sbpipe: unloaded
+[   75.936586] sbpipe: init started
+[   75.985250] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   76.652157] sbpipe: unloaded
+[   77.655806] sbpipe: init started
+[   77.712389] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   78.342354] sbpipe: unloaded
+[   79.428522] sbpipe: init started
+[   79.468047] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   80.048849] sbpipe: unloaded
+[   80.968591] sbpipe: init started
+[   81.012020] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   81.595853] sbpipe: unloaded
+[   82.523749] sbpipe: init started
+[   82.559625] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   83.162116] sbpipe: unloaded
+[   84.341813] sbpipe: init started
+[   84.401330] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   85.080612] sbpipe: unloaded
+[   86.068793] sbpipe: init started
+[   86.113341] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   86.736326] sbpipe: unloaded
+[   87.762635] sbpipe: init started
+[   87.791673] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   88.403265] sbpipe: unloaded
+[   89.477229] sbpipe: init started
+[   89.517118] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   89.951965] sbpipe: unloaded
+[   90.485088] sbpipe: init started
+[   90.506748] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   90.851825] sbpipe: unloaded
+[   91.374988] sbpipe: init started
+[   91.390241] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   91.707303] sbpipe: unloaded
+[   92.252166] sbpipe: init started
+[   92.279266] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   92.599402] sbpipe: unloaded
+[   93.720954] sbpipe: init started
+[   93.763239] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   94.516141] sbpipe: unloaded
+[   95.560467] sbpipe: init started
+[   95.613475] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   96.204340] sbpipe: unloaded
+[   97.226086] sbpipe: init started
+[   97.276953] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   97.847104] sbpipe: unloaded
+[   98.773476] sbpipe: init started
+[   98.809278] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[   99.435939] sbpipe: unloaded
+[  100.452341] sbpipe: init started
+[  100.505591] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  101.100070] sbpipe: unloaded
+[  102.156742] sbpipe: init started
+[  102.181481] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  102.848170] sbpipe: unloaded
+[  103.842347] sbpipe: init started
+[  103.923727] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  104.588484] sbpipe: unloaded
+[  105.656190] sbpipe: init started
+[  105.691221] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  106.264667] sbpipe: unloaded
+[  107.404892] sbpipe: init started
+[  107.447348] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  108.087639] sbpipe: unloaded
+[  109.103727] sbpipe: init started
+[  109.152915] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  109.821310] sbpipe: unloaded
+[  111.112209] sbpipe: init started
+[  111.164789] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  111.828068] sbpipe: unloaded
+[  112.860951] sbpipe: init started
+[  112.897323] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  113.465833] sbpipe: unloaded
+[  114.532525] sbpipe: init started
+[  114.570114] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  115.605583] sbpipe: unloaded
+[  116.717672] sbpipe: init started
+[  116.798738] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  117.143365] sbpipe: unloaded
+[  117.706883] sbpipe: init started
+[  117.723044] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  118.061087] sbpipe: unloaded
+[  118.609041] sbpipe: init started
+[  118.632846] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  119.256166] sbpipe: unloaded
+[  120.312566] sbpipe: init started
+[  120.375977] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  120.992816] sbpipe: unloaded
+[  122.075634] sbpipe: init started
+[  122.133487] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  122.763327] sbpipe: unloaded
+[  123.850707] sbpipe: init started
+[  123.887790] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  124.527800] sbpipe: unloaded
+[  125.583506] sbpipe: init started
+[  125.666184] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  126.301379] sbpipe: unloaded
+[  127.364537] sbpipe: init started
+[  127.432849] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  128.001023] sbpipe: unloaded
+[  129.057917] sbpipe: init started
+[  129.104153] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  129.780608] sbpipe: unloaded
+[  130.831670] sbpipe: init started
+[  130.895246] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  131.523666] sbpipe: unloaded
+[  132.622658] sbpipe: init started
+[  132.696871] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  133.296227] sbpipe: unloaded
+[  134.374726] sbpipe: init started
+[  134.441147] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  135.029175] sbpipe: unloaded
+[  140.653407] SBTEST-115-F01-4096
+[  141.767137] sbpipe: init started
+[  141.835366] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  144.524019] sbpipe: unloaded
+[  146.328686] SBTEST-115-F02-4096
+[  146.901139] sbpipe: init started
+[  146.979905] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  148.957399] sbpipe: unloaded
+[  150.079202] SBTEST-115-F03-4096
+[  150.385224] sbpipe: init started
+[  150.436782] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  152.084063] sbpipe: unloaded
+[  153.653110] SBTEST-115-F04-4096
+[  154.163023] sbpipe: init started
+[  154.199443] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  158.579870] sbpipe: unloaded
+[  160.159462] SBTEST-115-R02-4096
+[  160.686390] sbpipe: init started
+[  160.731745] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  164.189887] sbpipe: unloaded
+[  165.907955] SBTEST-115-R03-4096
+[  166.739150] sbpipe: init started
+[  166.788376] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  170.385151] sbpipe: unloaded
+[  173.381229] SBTEST-115-W01-4096
+[  173.910206] sbpipe: init started
+[  173.962330] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  176.112129] sbpipe: unloaded
+[  177.884805] SBTEST-115-W02-4096
+[  178.573133] sbpipe: init started
+[  178.632684] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  180.816626] sbpipe: unloaded
+[  181.731553] SBTEST-115-W03-4096
+[  182.025923] sbpipe: init started
+[  182.053071] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  184.485582] sbpipe: unloaded
+[  186.103918] SBTEST-115-W04-4096
+[  186.660132] sbpipe: init started
+[  186.707918] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  188.813560] sbpipe: unloaded
+[  190.510959] SBTEST-115-A01-4096
+[  191.093600] sbpipe: init started
+[  191.156974] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  193.172677] sbpipe: unloaded
+[  194.838274] SBTEST-115-A02-4096
+[  195.367609] sbpipe: init started
+[  195.419999] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  198.434767] sbpipe: unloaded
+[  200.249163] SBTEST-115-N01-4096
+[  200.803802] sbpipe: init started
+[  200.861526] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  202.972043] sbpipe: unloaded
+[  204.672415] SBTEST-115-G01-4096
+[  205.229463] sbpipe: init started
+[  205.268042] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  208.981861] sbpipe: unloaded
+[  210.825035] SBTEST-115-G02-4096
+[  211.428773] sbpipe: init started
+[  211.480212] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  215.878122] sbpipe: unloaded
+[  216.769909] SBTEST-115-E01-4096
+[  217.062825] sbpipe: init started
+[  217.080501] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  218.099434] sbpipe: unloaded
+[  219.678640] SBTEST-115-P01-4096
+[  220.220443] sbpipe: init started
+[  220.295758] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  222.375208] sbpipe: unloaded
+[  224.024438] SBTEST-115-P02-4096
+[  224.571623] sbpipe: init started
+[  224.609906] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=4096
+[  227.556709] sbpipe: unloaded
+[  229.237643] SBTEST-115-F01-64
+[  229.867885] sbpipe: init started
+[  229.916062] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  231.899372] sbpipe: unloaded
+[  233.530152] SBTEST-115-F02-64
+[  234.066851] sbpipe: init started
+[  234.101274] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  236.143104] sbpipe: unloaded
+[  237.905246] SBTEST-115-F03-64
+[  238.469628] sbpipe: init started
+[  238.528663] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  240.627150] sbpipe: unloaded
+[  242.497038] SBTEST-115-F04-64
+[  243.013645] sbpipe: init started
+[  243.051884] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  248.892699] sbpipe: unloaded
+[  250.801736] SBTEST-115-R02-64
+[  251.333266] sbpipe: init started
+[  251.380641] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  255.213180] sbpipe: unloaded
+[  257.048946] SBTEST-115-R03-64
+[  257.693095] sbpipe: init started
+[  257.724694] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  260.675003] sbpipe: unloaded
+[  262.168686] SBTEST-115-W01-64
+[  262.443700] sbpipe: init started
+[  262.463794] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  263.628018] sbpipe: unloaded
+[  264.505133] SBTEST-115-W02-64
+[  264.782695] sbpipe: init started
+[  264.800512] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  266.308904] sbpipe: unloaded
+[  267.780771] SBTEST-115-W03-64
+[  268.367004] sbpipe: init started
+[  268.418358] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  271.412062] sbpipe: unloaded
+[  272.964310] SBTEST-115-W04-64
+[  273.523566] sbpipe: init started
+[  273.556645] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  275.894837] sbpipe: unloaded
+[  278.036622] SBTEST-115-A01-64
+[  278.583880] sbpipe: init started
+[  278.620138] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  280.808386] sbpipe: unloaded
+[  282.575591] SBTEST-115-A02-64
+[  283.130677] sbpipe: init started
+[  283.188093] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  287.580907] sbpipe: unloaded
+[  290.084013] SBTEST-115-N01-64
+[  290.749376] sbpipe: init started
+[  290.844463] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  293.543579] sbpipe: unloaded
+[  295.384597] SBTEST-115-G01-64
+[  296.235154] sbpipe: init started
+[  296.276823] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  302.755317] sbpipe: unloaded
+[  304.140690] SBTEST-115-G02-64
+[  304.934981] sbpipe: init started
+[  305.000026] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  309.867613] sbpipe: unloaded
+[  311.997043] SBTEST-115-E01-64
+[  312.843538] sbpipe: init started
+[  312.920470] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  315.993718] sbpipe: unloaded
+[  318.674416] SBTEST-115-P01-64
+[  319.900169] sbpipe: init started
+[  320.029080] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  323.207697] sbpipe: unloaded
+[  325.227261] SBTEST-115-P02-64
+[  325.948865] sbpipe: init started
+[  326.047704] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=64
+[  326.286557] random: crng init done
+[  328.547230] sbpipe: unloaded
+[  329.600274] SBTEST-115-A03-128
+[  330.022800] sbpipe: init started
+[  330.047427] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=128
+[  342.401350] sbpipe: unloaded
+[  345.116438] SBTEST-115-C01-1000
+[  345.853313] sbpipe: init started
+[  345.887429] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=1000
+[  409.753738] sbpipe: unloaded
+[  412.070297] SBTEST-115-C02-1000
+[  412.412305] sbpipe: init started
+[  412.472560] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=1000
+[  425.830383] sbpipe: unloaded
+[  426.792001] SBTEST-115-C03-512
+[  427.077820] sbpipe: init started
+[  427.103065] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=512
+[  450.448215] sbpipe: unloaded
+[  452.328934] SBTEST-115-MUT
+[  453.072475] sbpipe: init started
+[  453.131624] sbpipe: loaded: 2 devices, major=511 minor=0 capacity=1000
+[  455.776129] sbpipe: unloaded
